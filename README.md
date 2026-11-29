@@ -97,9 +97,11 @@ import { Button } from '@halth/design-system/button';
 | `Chip` | `@halth/design-system/chip` (or `@halth/design-system`) | – |
 | `CopyButton` | `@halth/design-system/copy-button` (or `@halth/design-system`) | – |
 | `EmptyState` | `@halth/design-system/empty-state` (or `@halth/design-system`) | – |
+| `HalthCardsPill` | `@halth/design-system/halth-cards-pill` (or `@halth/design-system`) | – |
 | Icons, e.g. `CheckIcon`, `SearchIcon`, `CalendarIcon` (Lucide under HaltH names; see Storybook → Components → Icons) | `@halth/design-system/icons` (or `@halth/design-system`) | – |
 | `Input` | `@halth/design-system/input` (or `@halth/design-system`) | – |
 | `Modal` (`Modal.Header`, `Modal.Body`, `Modal.Footer`) | `@halth/design-system/modal` (or `@halth/design-system`) | – |
+| `PromoCard` | `@halth/design-system/promo-card` (or `@halth/design-system`) | – |
 | `Skeleton` | `@halth/design-system/skeleton` (or `@halth/design-system`) | – |
 | `Spinner` | `@halth/design-system/spinner` (or `@halth/design-system`) | – |
 | `Switch` | `@halth/design-system/switch` (or `@halth/design-system`) | – |

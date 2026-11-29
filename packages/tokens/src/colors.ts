@@ -53,6 +53,11 @@ export const success = {
   DEFAULT: '#15803d',
 } as const;
 
+/** Light green surfaces, e.g. the `HalthCardsPill` background (`bg-brand-green-75`). */
+export const brandGreen = {
+  75: '#e5edeb',
+} as const;
+
 export const brand = {
   cream: '#f6f6ea',
   charcoal: '#4e4e4e',
@@ -68,5 +73,6 @@ export const palette = {
   sun,
   stone,
   success,
+  'brand-green': brandGreen,
   ...brand,
 } as const;
