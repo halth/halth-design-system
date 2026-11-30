@@ -32,7 +32,7 @@ export function AttributeChip({ label, children, onPress, className }: Attribute
           onPress={onPress}
           className={cn(
             CHIP_CLASS,
-            '[--button-bg:var(--card)] [--button-bg-hover:var(--color-primary-50)]',
+            '[--button-bg:var(--color-card)] [--button-bg-hover:var(--color-primary-50)]',
             className
           )}
         >

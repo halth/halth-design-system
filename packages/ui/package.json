@@ -83,6 +83,14 @@
       "types": "./dist/empty-state.d.ts",
       "import": "./dist/empty-state.js"
     },
+    "./halth-cards-pill": {
+      "types": "./dist/halth-cards-pill.d.ts",
+      "import": "./dist/halth-cards-pill.js"
+    },
+    "./promo-card": {
+      "types": "./dist/promo-card.d.ts",
+      "import": "./dist/promo-card.js"
+    },
     "./input": {
       "types": "./dist/input.d.ts",
       "import": "./dist/input.js"

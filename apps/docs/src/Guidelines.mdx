@@ -267,6 +267,12 @@ If the image fails to load, or there is no brand or `src`, it shows `CreditCardI
 
 </Topic>
 
+<Topic title="HalthCardsPill">
+
+Someone's HaltH wallet at a glance, on a `bg-brand-green-75` pill: the HaltH logomark, then an `AttributeChip` for each of payment method, health fund card and Medicare card, always in that order. A card on file shows its `CardLogo` on a white chip; a missing card shows a dashed `+ Payment`, `+ Insurance` or `+ Medicare` chip so the gap is obvious. Pass `onOpenCard` and `onAddCard` to make the chips buttons. In the business app, set `isMember` so the logomark says whether the client is on HaltH, and pass an `invite` action to show instead of the chips when the client has no cards.
+
+</Topic>
+
 <Topic title="Card">
 
 <Canvas of={CardStories.AllVariants} />
@@ -332,6 +338,12 @@ If a card needs more than a section or a row, such as several regions, a status 
 <Canvas of={BookingCardStories.List} />
 
 A booking in the calendar, with its own two-column layout and the same pressable states as `Card`. It takes display props, so the app maps its `Booking` data first. Its whole surface is a stretched `<button>` placed beside the inner buttons rather than around them, so the inner buttons keep working without nesting.
+
+</Topic>
+
+<Topic title="PromoCard">
+
+A compact link card for promoting something, such as "More from HaltH" on the member Home: an 88px square artwork tile (`rounded-tile`) on the left, a one-line title and a two-line brand-green subtitle. It is an outline card the same height as a list card and uses the same hover, focus and press states. The whole card is one link; set `isExternal` for pages outside the app so it opens in a new tab and says so to screen readers. The tile is decorative.
 
 </Topic>
 

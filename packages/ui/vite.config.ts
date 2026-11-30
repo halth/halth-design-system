@@ -35,6 +35,8 @@ export default defineConfig({
         checkbox: resolve(root, 'src/checkbox.ts'),
         'copy-button': resolve(root, 'src/copy-button.ts'),
         'empty-state': resolve(root, 'src/empty-state.ts'),
+        'halth-cards-pill': resolve(root, 'src/halth-cards-pill.ts'),
+        'promo-card': resolve(root, 'src/promo-card.ts'),
         input: resolve(root, 'src/input.ts'),
         skeleton: resolve(root, 'src/skeleton.ts'),
         spinner: resolve(root, 'src/spinner.ts'),
