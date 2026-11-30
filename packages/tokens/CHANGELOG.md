@@ -1,5 +1,11 @@
 # @halth/design-system-tokens
 
+## 0.3.1
+
+### Patch Changes
+
+- First release published to npm with trusted publishing (OIDC).
+
 ## 0.3.0
 
 ### Minor Changes
