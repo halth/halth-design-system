@@ -87,6 +87,10 @@
       "types": "./dist/input.d.ts",
       "import": "./dist/input.js"
     },
+    "./input-otp": {
+      "types": "./dist/input-otp.d.ts",
+      "import": "./dist/input-otp.js"
+    },
     "./skeleton": {
       "types": "./dist/skeleton.d.ts",
       "import": "./dist/skeleton.js"

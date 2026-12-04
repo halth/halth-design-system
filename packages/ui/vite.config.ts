@@ -36,6 +36,7 @@ export default defineConfig({
         'copy-button': resolve(root, 'src/copy-button.ts'),
         'empty-state': resolve(root, 'src/empty-state.ts'),
         input: resolve(root, 'src/input.ts'),
+        'input-otp': resolve(root, 'src/input-otp.ts'),
         skeleton: resolve(root, 'src/skeleton.ts'),
         spinner: resolve(root, 'src/spinner.ts'),
         switch: resolve(root, 'src/switch.ts'),
