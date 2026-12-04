@@ -15,6 +15,7 @@ export * from './copy-button';
 export * from './empty-state';
 export * from './icons';
 export * from './input';
+export * from './input-otp';
 export * from './modal';
 export * from './skeleton';
 export * from './spinner';

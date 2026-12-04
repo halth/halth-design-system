@@ -7,6 +7,7 @@ import * as CardStories from '../../../packages/ui/src/components/card/Card.stor
 import * as ChipStories from '../../../packages/ui/src/components/chip/Chip.stories';
 import * as EmptyStateStories from '../../../packages/ui/src/components/empty-state/EmptyState.stories';
 import * as InputStories from '../../../packages/ui/src/components/input/Input.stories';
+import * as InputOtpStories from '../../../packages/ui/src/components/input-otp/InputOtp.stories';
 import { BrandPage, Hero, Prose, Section, Topic } from './BrandPage';
 import { IconGroups, IconSizes } from './IconGuide';
 import { RadiusScale } from './Foundations';
@@ -424,6 +425,18 @@ Every text field: a label above, the field, then help text or an error. Fields a
 - **`type`:** `text`, `email`, `tel`, `password` or `url`, so phones show the right keyboard.
 - **`type="search"`:** the search field, with a search icon and a clear button. There is no separate search bar.
 - **`startContent`:** an icon or prefix, such as `MailIcon` or "$".
+- No visible label? Pass `aria-label`.
+
+</Topic>
+
+<Topic title="InputOtp">
+
+<Canvas of={InputOtpStories.AllVariants} />
+
+One-time codes, such as the 4-digit SMS sign-in code: one digit per 56px `rounded-tile` slot on `bg-secondary`, with the label above and help text or an error under it. Digits only.
+
+- **`onComplete`:** fires when the last slot is filled, so the code can be checked without a button press.
+- **`layout="fill"`:** stretches the slots across the width, for narrow screens.
 - No visible label? Pass `aria-label`.
 
 </Topic>
