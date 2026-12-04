@@ -11,7 +11,7 @@ The single source of truth for UI components and design tokens across HaltH apps
 - `apps/docs`: Storybook showcase, deployed to private GitHub Pages on every merge to `main` (`.github/workflows/docs.yml`); view it at https://fascia.halth.com (also https://ideal-succotash-1gwzw4v.pages.github.io)
 
 **Stack:** React 19 + TypeScript, HeroUI v3 (`@heroui/react`, built on React Aria), Tailwind CSS v4
-**Release:** Changesets → `pnpm version-packages` PR into `main` → run the Release workflow → npm (public); label a PR `snapshot` for a test version
+**Release:** Changesets → the Release workflow opens a version PR into `main` → merging it publishes to npm (public); label a PR `snapshot` for a test version
 
 ## ⛔ Critical Rules
 

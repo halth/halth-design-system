@@ -1,14 +1,17 @@
 name: Release
 
-# Run from the Actions tab once the version PR (`pnpm version-packages`) has merged into main.
-# Publishes every package version that isn't on npm yet and pushes its git tag.
+# On every push to main: while changesets are pending, opens or updates the "Version packages" PR;
+# once that PR merges, publishes every package version that isn't on npm yet and pushes its git tag.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 concurrency: ${{ github.workflow }}
 
 permissions:
   contents: write
+  pull-requests: write
   id-token: write
 
 jobs:
@@ -25,14 +28,11 @@ jobs:
           registry-url: https://registry.npmjs.org
           scope: '@halth'
       - run: pnpm install --frozen-lockfile
-      - name: Check versions are bumped
-        run: |
-          if [ -n "$(find .changeset -name '*.md' ! -name README.md)" ]; then
-            echo "::error::Unreleased changesets on main. Run pnpm version-packages in a PR to main first."
-            exit 1
-          fi
-      - run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-      - run: pnpm release
-      - run: git push origin --tags
+      - uses: changesets/action@v1
+        with:
+          version: pnpm version-packages
+          publish: pnpm release
+          title: 'chore: version packages'
+          commit: 'chore: version packages'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
