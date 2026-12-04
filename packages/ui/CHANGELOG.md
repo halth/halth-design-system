@@ -1,5 +1,15 @@
 # @halth/design-system
 
+## 0.4.0
+
+### Minor Changes
+
+- b2071a2: Add `InputOtp` for one-time codes such as the SMS sign-in code.
+
+### Patch Changes
+
+- @halth/design-system-tokens@0.4.0
+
 ## 0.3.1
 
 ### Patch Changes
